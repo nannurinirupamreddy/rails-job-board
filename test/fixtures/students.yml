@@ -1,0 +1,8 @@
+maya:
+  name: Maya
+  email: maya@example.edu
+  api_token: maya-token-0000000000000000
+leo:
+  name: Leo
+  email: leo@example.edu
+  api_token: leo-token-00000000000000000

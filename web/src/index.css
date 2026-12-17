@@ -1,0 +1,15 @@
+:root { font-family: system-ui, sans-serif; color: #1a1a1a; background: #fafafa; }
+main { max-width: 860px; margin: 2rem auto; padding: 0 1rem; }
+.filters { display: flex; flex-wrap: wrap; gap: .5rem; align-items: center; margin-bottom: .75rem; }
+.filters input:not([type=checkbox]), .filters select { padding: .45rem .6rem; border: 1px solid #bbb; border-radius: 6px; }
+button { padding: .45rem .9rem; border: 1px solid #555; border-radius: 6px; background: #fff; cursor: pointer; }
+button[aria-pressed=true] { background: #1a1a1a; color: #fff; }
+button:disabled { opacity: .45; cursor: default; }
+.token { display: block; font-size: .85rem; margin-bottom: 1rem; }
+.token input { width: 18rem; padding: .3rem; }
+.jobs { list-style: none; padding: 0; }
+.jobs li { display: flex; justify-content: space-between; align-items: center; gap: 1rem;
+           padding: .8rem 0; border-bottom: 1px solid #e3e3e3; }
+.meta { color: #555; font-size: .9rem; margin-top: .2rem; }
+.pager { display: flex; gap: 1rem; align-items: center; margin-top: 1rem; }
+.error { color: #a40000; }

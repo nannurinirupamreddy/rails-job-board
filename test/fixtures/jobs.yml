@@ -1,0 +1,32 @@
+rails_intern:
+  employer: atlas
+  title: Software Engineer Intern
+  description: Build product features with Ruby on Rails and React.
+  location: New York, NY
+  job_type: internship
+  remote: false
+  posted_at: <%= 1.day.ago.to_fs(:db) %>
+data_analyst:
+  employer: cedar
+  title: Data Analyst New Grad
+  description: Analyze patient data with SQL and Python.
+  location: Boston, MA
+  job_type: full_time
+  remote: true
+  posted_at: <%= 2.days.ago.to_fs(:db) %>
+remote_intern:
+  employer: cedar
+  title: Data Science Intern
+  description: Run experiments. Discounts of 100% are not a thing.
+  location: Boston, MA
+  job_type: internship
+  remote: true
+  posted_at: <%= 3.days.ago.to_fs(:db) %>
+old_part_time:
+  employer: atlas
+  title: Recruiting Coordinator Part-Time
+  description: Schedule interviews.
+  location: Seattle, WA
+  job_type: part_time
+  remote: false
+  posted_at: <%= 30.days.ago.to_fs(:db) %>

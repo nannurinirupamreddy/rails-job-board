@@ -1,0 +1,12 @@
+/.bundle
+/log/*
+/tmp/*
+!/log/.keep
+!/tmp/.keep
+/storage/*
+/config/master.key
+/config/credentials/*.key
+.env*
+node_modules/
+web/dist/
+web/node_modules/
